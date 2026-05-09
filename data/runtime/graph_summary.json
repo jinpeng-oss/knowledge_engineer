@@ -1,0 +1,23 @@
+{
+  "node_counts": {
+    "Disease": 11,
+    "Ingredient": 2884,
+    "Nutrient": 14,
+    "Feature": 718,
+    "Dish": 1116,
+    "TCMAdvice": 51,
+    "EvidenceChunk": 19
+  },
+  "edge_count": 56733,
+  "relationship_types": [
+    "HAS_FEATURE",
+    "HAS_NUTRIENT",
+    "HAS_TCM_ADVICE",
+    "NOT_RECOMMENDED_FOR",
+    "RECOMMENDS_FEATURE",
+    "RECOMMENDS_MATERIA",
+    "SUITABLE_FOR",
+    "SUPPORTS",
+    "USES_INGREDIENT"
+  ]
+}
